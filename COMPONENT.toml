@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-stty"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "stty(1)-compatible terminal line-settings tool"
+upstream = []
+
+[contract]
+provides = ["stty"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
