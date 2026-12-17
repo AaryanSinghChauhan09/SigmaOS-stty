@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - stty(1)-compatible terminal line-settings tool
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-stty-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
