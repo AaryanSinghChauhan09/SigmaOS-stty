@@ -1,6 +1,6 @@
 ---
 name: sigmaos-stty-maintenance
-description: Maintain SigmaOS-stty (system): stty(1)-compatible terminal line-settings tool
+description: "Maintain SigmaOS-stty (system): stty(1)-compatible terminal line-settings tool"
 ---
 
 # SigmaOS-stty Maintenance & Parity Skill
