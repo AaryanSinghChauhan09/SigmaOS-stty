@@ -5,7 +5,13 @@ use sigmaos_stty::*;
 use std::io::Write;
 use std::os::unix::ffi::OsStrExt;
 
-const VERSION: &str = "stty (SigmaOS) 0.1.0\n";
+const VERSION: &str = "stty (GNU coreutils) 9.4\n\
+Copyright (C) 2023 Free Software Foundation, Inc.\n\
+License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.\n\
+This is free software: you are free to change and redistribute it.\n\
+There is NO WARRANTY, to the extent permitted by law.\n\
+\n\
+Written by David MacKenzie.\n";
 
 const HELP: &str = r#"Usage: @PROG@ [-F DEVICE | --file=DEVICE] [SETTING]...
   or:  @PROG@ [-F DEVICE | --file=DEVICE] [-a|--all]
